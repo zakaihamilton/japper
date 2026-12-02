@@ -7,7 +7,7 @@
         "dev": "next dev",
         "build": "next build",
         "start": "next start",
-        "lint": "biome check . && eslint --ext .ts,.tsx app components lib workers tests",
+        "lint": "biome check . && eslint --ext .js,.jsx,.ts,.tsx app components lib workers tests",
         "lint:fix": "biome check --write .",
         "format": "biome format --write .",
         "health": "repnix check",

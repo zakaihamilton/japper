@@ -15,14 +15,14 @@
         "health:duplication": "jscpd app",
         "health:architecture": "depcruise --output-type json --config -- app",
         "health:licenses": "license-checker --json",
-        "health:documentation": "markdownlint-cli2 \"**/*.md\" \"#node_modules\" \"#playwright-report\" \"#test-results\" \"#coverage\" \"#dist\" \"#build\" \"#.next\" \"#.turbo\" \"#.git\" \"#generated\" \"#AGENTS.md\" \"#CLAUDE.md\"",
+        "health:documentation": "markdownlint-cli2 \"**/*.md\" \"#node_modules\" \"#playwright-report\" \"#test-results\" \"#coverage\" \"#dist\" \"#build\" \"#.next\" \"#.turbo\" \"#.git\" \"#.repnix\" \"#generated\" \"#AGENTS.md\" \"#CLAUDE.md\"",
         "health:a11y": "playwright test tests/e2e/guardrails.spec.ts --project=chromium --grep=WCAG",
         "health:visual": "if [ \"$RUN_VISUAL_REGRESSION\" = \"1\" ] || [ \"$(uname)\" = \"Darwin\" ]; then playwright test tests/e2e/guardrails.spec.ts --project=chromium; else echo \"Visual regression runs in the macOS guardrail job.\"; fi",
         "health:styles": "stylelint --formatter json \"**/*.{css,pcss,postcss}\""
     },
     "dependencies": {
         "lucide-react": "^0.556.0",
-        "next": "16.4.6",
+        "next": "16.5.1",
         "react": "^19.2.1",
         "react-dom": "^19.2.1"
     },
@@ -41,7 +41,7 @@
         "knip": "^6.32.2",
         "license-checker": "^25.0.1",
         "markdownlint-cli2": "^0.23.2",
-        "repnix": "^1.1.0",
+        "repnix": "^1.2.0",
         "stylelint": "^17.11.1",
         "stylelint-config-standard": "^40.0.0",
         "typescript": "^5"
